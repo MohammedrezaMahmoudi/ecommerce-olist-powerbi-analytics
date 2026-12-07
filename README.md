@@ -8,31 +8,19 @@ The project includes data preparation, data modeling, business analysis, and an 
 
 Dashboard Preview
 
-[Sales Overview Dashboard](screenshots/dashboard-overview.png)
+Sales Overview Dashboard
 
 Key Business Metrics
 
-Total Sales
-Total Orders
-Average Order Value (AOV)
-Total Freight
-Delivery Rate
-Cancellation Rate
+Total Sales Total Orders Average Order Value (AOV) Total Freight Delivery Rate Cancellation Rate
 
 Dashboard Features
 
-Interactive Year, Month, and Order Status slicers
-Sales trend analysis
-Product category performance
-Sales distribution by customer state
-Order status analysis
+Interactive Year, Month, and Order Status slicers Sales trend analysis Product category performance Sales distribution by customer state Order status analysis
 
 Tools & Technologies
 
-Power BI
-Power Query
-SQL Server
-DAX
+Power BI Power Query SQL Server DAX
 
 Dataset
 
